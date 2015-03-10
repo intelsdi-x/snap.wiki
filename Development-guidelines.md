@@ -16,3 +16,13 @@
 
 * private section
     * the same order as in public section
+
+## go idioms
+
+(roughly based on [this](http://peter.bourgon.org/go-in-production/))
+
+### allocating new structs:
+
+* prefer `foo := pkg.Foo{}` instead of `var foo pkg.Foo`
+* prefer `foo := &pkg.Foo{}` instead of `foo := new(pkg.Foo)`
+           
