@@ -17,7 +17,7 @@
 * private section
     * the same order as in public section
 
-## code pratices
+## code practices
 
 (roughly based on [this](http://peter.bourgon.org/go-in-production/))
 
