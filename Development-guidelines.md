@@ -19,7 +19,7 @@
 
 ## code practices
 
-(roughly based on [this](http://peter.bourgon.org/go-in-production/))
+(adhere to [google](https://code.google.com/p/go-wiki/wiki/CodeReviewComments) and roughly based on [soundcloud](http://peter.bourgon.org/go-in-production/))
 
 #### allocating new structs:
 
