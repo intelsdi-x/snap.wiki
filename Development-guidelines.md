@@ -12,7 +12,7 @@
         * private methods
         * private struct only used within given public struct (eg. small structs which are used by only this public struct, should be close to this struct)
     * public functions
-    * public vars and singletons aka.
+    * public vars and singletons
 
 * private section (things that are used within whole package)
     * the same order as in public section
