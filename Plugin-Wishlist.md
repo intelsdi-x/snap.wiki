@@ -3,6 +3,7 @@ Will eventually be sorted by [@sarahhan88](https://github.com/sarahhan88) and [@
 
 ### Collector
 
+- CollectD native
 - Prometheus
 - PCM (native)
 - Pulse App Endpoint (needs event spec)
