@@ -19,6 +19,7 @@ Will eventually be sorted by [@sarahhan88](https://github.com/sarahhan88) and [@
 
 - Caffe
 - Oslo
+- bin packing algo for fudge-plugin
 
 ### Publisher
 
