@@ -113,5 +113,5 @@ localhost:8181/v1/tasks/<taskID>
 localhost:8181/v1/tasks/<taskID>/watch
 ```
 
-To load all plugins at once do ctrl-c on your pulsed run and do this instead:
+To load all plugins at once do ctrl-c on your pulsed run and do this instead:   
 `pulsed -l 1 -a $PULSE_PATH/plugin`
