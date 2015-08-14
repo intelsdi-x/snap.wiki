@@ -73,6 +73,12 @@ cd pulse
 make
 ```
 
+If you see error messages such as ‘godep: command not found’ after running `make` add this to the .bashrc:
+```
+export GOBIN=$GOPATH/bin
+export PATH=$PATH:$GOBIN
+```
+
 ## Updating code with commits on master
 ```
 git remote add upstream https://github.com/intelsdi-x/pulse.git(only do this once)
