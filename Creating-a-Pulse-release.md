@@ -1,4 +1,4 @@
-PR #295 added the ability for anyone on the team to push a release of Pulse to intelsdi-x/pulse. By running "make release", make will attempt to build Pulse on your machine for both Mac OS X (64bit) and Linux (64 bit). Thanks to golang compilers cross compilation feature, adding new targets will be trivial.
+PR [#295](https://github.com/intelsdi-x/pulse/pull/295) added the ability for anyone on the team to push a release of Pulse to intelsdi-x/pulse. By running "make release", make will attempt to build Pulse on your machine for both Mac OS X (64bit) and Linux (64 bit). Thanks to golang compilers cross compilation feature, adding new targets will be trivial.
 
 ## TL;DR
 ```
