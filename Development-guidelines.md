@@ -5,12 +5,12 @@
 * public section 
     * simple constants
     * enums: type followed by constants + iota
-    * interfaces
     * structs and for each: 
         * constructors
         * public methods
         * private methods
         * private struct only used within given public struct (eg. small structs which are used by only this public struct, should be close to this struct)
+    * interfaces (close to entity that utilizes interface)
     * public functions
     * public vars and singletons
 
@@ -41,12 +41,6 @@ const (
     FooOff
 )
 
-// interface for being Fooer
-type Fooer interface {
-    // DoFoo does foo for given bar and returns number of bars
-    DoFoo(bar int) int
-}
-
 // structs
 type SimpleFoo struct {
     // Public fields
@@ -73,7 +67,13 @@ func (sf *SimpleFoo) doThat() {
 type internalData struct {
 }
 
-// DoSomething does something publicly
+// interface for being Fooer
+type Fooer interface {
+    // DoFoo does foo for given bar and returns number of bars
+    DoFoo(bar int) int
+}
+
+// DoSomething does something publicly (and Fooer interface is part of function signature)
 func DoSomething(foo Fooer) int {
     return 2
 }
