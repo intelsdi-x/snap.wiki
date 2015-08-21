@@ -20,3 +20,5 @@ The Pulse daemon (pulsed) is a modular application that consists of a control mo
 --log-path, -o - Path to store log files for pulsed (**default: log to stdout**)
 
 --max-procs, -c - This setting configures GOMAXPROCS runtime setting for pulsed (**default: 1**). This flag will also be set if an env variable named GOMAXPROCS is set but the flag on the command line is not passed. Setting the flag on the command line will override the env variable GOMAXPROCS. The max number of CPUs allowed to be set either through the env variable or the command line flag equals the max number of CPUs in the system.
+
+--version, -v - Prints the version of pulsed
