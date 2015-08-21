@@ -15,6 +15,8 @@ The Pulse daemon (pulsed) is a modular application that consists of a control mo
 
 --disable-api, -d - This setting will disable the REST API for pulsed.
 
+--help, -h - Prints the command line options for pulsed
+
 --log-level, -l - Set the log level for pulsed logging (**default: 3 (warning)**) Valid levels are 1 (Debug), 2 (Info), 3 (Warning), 4 (Error), 5 (Fatal)
 
 --log-path, -o - Path to store log files for pulsed (**default: log to stdout**)
