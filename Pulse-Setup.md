@@ -10,7 +10,7 @@ If you're using Windows, create a Linux VM. (E.g. in Virtual Box: https://www.vi
 Instructions on installing the latest version of go via GVM (Go Version Manager)
 http://www.hostingadvice.com/how-to/install-golang-on-ubuntu/
 
-Installing Go if you don’t want to use GVM (make sure it is at least 1.3): https://golang.org/doc/install
+Installing Go if you don’t want to use GVM (make sure it is **go1.5**): https://golang.org/doc/install
 
 ###Create directories
 ```
