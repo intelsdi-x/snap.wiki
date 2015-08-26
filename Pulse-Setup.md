@@ -88,9 +88,18 @@ git pull --rebase upstream master
 ## Testing 	
 `./scripts/test.sh`
 
-If you want to use Sublime 2 text editor:
-Add package control
-In package control, add godef and sublimego
+If you get an error like:
+```
+Expected: 'dial tcp: unknown port tcp/-1'
+Actual:   'dial tcp: lookup tcp/-1: nodename nor servname provided, or not known'
+(Should be equal)
+```
+The current work around is:
+`export GODEBUG=netdns=go`
+
+If you want to use Sublime text editor:  
+Add package control (https://packagecontrol.io/installation)  
+In package control, add GoSublime and Godef (to jump to function definitions)
 
 ## Plugins
 https://github.com/intelsdi-x/pulse/blob/master/cmd/pulsectl/README.md
