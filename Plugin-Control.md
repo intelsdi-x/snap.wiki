@@ -1,0 +1,1 @@
+Pulsed's plugin control component manages the plugins which pulsed communicates with
