@@ -1,18 +1,18 @@
 This is the master catalog of plugins for Pulse. The plugins in this list may be written by multiple sources. Please examine the license and documentation of each plugin for more information.
 
-Maintained plugins
+## Maintained plugins
 
-Intel
+### Intel
 
 | Name  | Type  | Description | Link |
 | :------------ |:---------------:| :-----:| :--:|
 | Influx | Publisher | Writes to Influx Database | [pulse-plugin-publisher-influxdb](https://github.com/intelsdi-x/pulse-plugin-publisher-influxdb) |
 
-Third-party
+### Third-party
 
 TBD
 
-Committed plugins
+## Committed plugins
 These plugins are in active development. This list is useful if you want to reach out and contribute to the development.
 
 | Name  | Type  | Description | Link | Authors |
@@ -20,6 +20,7 @@ These plugins are in active development. This list is useful if you want to reac
 | Ceph | Collector | Collect from Ceph | - | izabella.raulin@intel.com |
 | SMART SSD | Collector | Collect SMART SSDs | - | lukasz.leszczuk@intel.com |
 
+## Wish List
 This is a wish list of plugins for Pulse. If you see one here and want to start on it please let us know.
 #### Collector
 
