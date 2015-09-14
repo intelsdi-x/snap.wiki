@@ -2,7 +2,7 @@ PR [#295](https://github.com/intelsdi-x/pulse/pull/295) added the ability for an
 
 ## TL;DR
 ```
-make release TAG=0.2.0 RELEASE=prerelease
+make release TAG=0.2.0 COMMIT=<40 character SHA of commit to tag>
 ```
 
 ## The boring details
@@ -11,23 +11,20 @@ make release TAG=0.2.0 RELEASE=prerelease
 (Currently only tested from Mac OS X and you have a valid GOPATH setup)
 
 1. brew install go --with-cc-all   (This will install go with cross compilation support on your laptop)
-1. go get github.com/intelsdi-x/github-release (cd to this directory and run make install)
+1. go get github.com/intelsdi-x/github-release (cd to this directory and run make install) Currently only supports v2.x or greater
 1. Configure an OAUTH token for your Github account (https://help.github.com/articles/creating-an-access-token-for-command-line-use/)
 1. Save your OAUTH token to whatever you use for passwords (I figured I should just point this out)
-1. Create three ENV variables
+1. Create an ENV variables
    * GITHUB_TOKEN="OAUTH Token"
-   * GITHUB_USER="your github user account"
-   * GITHUB_REPO=pulse
 1. Be on HEAD of master branch for pulse
-1. You have current tags for pulse (git fetch --tags)
 
 ### How to cut release
 
 ```
-make release (TAG=version) (RELEASE=prerelease)
+make release (TAG=version) (COMMIT=<commit to tag>)
 ```
 
-By default, TAG and RELEASE are optional. If TAG is not set, the tag will be set to the output of git describe which is the last tag plus number of commits since tag plus last commit hash. If RELEASE is left off, then the release pushed to Github will be labeled as the latest release and not a prerelease.
+By default, TAG and COMMIT are optional. If TAG is not set, the tag will be set to the output of git describe which is the last tag plus number of commits since tag plus last commit hash. If COMMIT is left off, then HEAD of Master branch will be tagged. Currently, all releases are marked as prerelease.
 
 ### How does it work?
 
@@ -84,7 +81,7 @@ After the build is completed, tar archives are created and compressed for both t
 - Support building rpm, deb, etc files
 - Windows support (did I just type that?)
 - Add more CYA to the release script
-- Support naming releases so we can be like the cool kids.
+
 
 ### ASSUMPTIONS: (huge right here)
 
