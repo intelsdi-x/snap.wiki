@@ -7,6 +7,7 @@ This is the master catalog of plugins for Pulse. The plugins in this list may be
 | Name  | Type  | Description | Link |
 | :------------ |:---------------:| :-----:| :--:|
 | Influx | Publisher | Writes to Influx Database | [pulse-plugin-publisher-influxdb](https://github.com/intelsdi-x/pulse-plugin-publisher-influxdb) |
+| Opentsdb | Publisher | Writes to Opentsdb Database | [pulse-plugin-publisher-opentsdb](https://github.com/intelsdi-x/pulse-plugin-publisher-opentsdb) |
 
 ### Third-party
 
