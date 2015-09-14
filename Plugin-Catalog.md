@@ -18,7 +18,7 @@ These plugins are in active development. This list is useful if you want to reac
 | Name  | Type  | Description | Link | Authors |
 | :------------ |:---------------:| :-----:| :--: | :--:|
 | Ceph | Collector | Collect from Ceph | - | izabella.raulin@intel.com |
-| SMART SSD | Collector | Collect SMART SSDs | - | lukasz.leszczuk@intel.com |
+| SMART SSD | Collector | Collect SMART SSDs | - | lukasz.mroz@intel.com |
 
 ## Wish List
 This is a wish list of plugins for Pulse. If you see one here and want to start on it please let us know.
