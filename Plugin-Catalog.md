@@ -14,7 +14,7 @@ This is the master catalog of plugins for Pulse. The plugins in this list may be
 TBD
 
 ## Committed plugins
-These plugins are in active development. This list is useful if you want to reach out and contribute to the development.
+These plugins are in planned/active development. This list is useful if you want to reach out and contribute to the development.
 
 | Name  | Type  | Description | Link | Authors |
 | :------------ |:---------------:| :-----:| :--: | :--:|
