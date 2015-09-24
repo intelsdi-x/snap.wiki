@@ -2,9 +2,9 @@
 
 The communication between the Pulse Daemon and the plugins is encrypted by default.  Should you want to disable the encrypted communication, when authoring a plugin, use the `Unsecure` option for your plugin's meta:
 ```go
-//Meta returns the metadata for the plugin
+//Meta returns the metadata for MyPlugin
 func Meta() *plugin.PluginMeta {
-	return plugin.NewPluginMeta(Name, Version, Type, ct, ct2, plugin.Unsecure(true))
+	return plugin.NewPluginMeta(name, ver, type, ct, ct2, plugin.Unsecure(true))
 }
 ```
 
