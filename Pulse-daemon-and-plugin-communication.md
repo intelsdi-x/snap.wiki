@@ -8,6 +8,8 @@ func Meta() *plugin.PluginMeta {
 }
 ```
 
+***
+
 ### How it works:
 
 ##### Stage 1: Plugin Start Up
