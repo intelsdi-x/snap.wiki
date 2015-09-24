@@ -21,6 +21,9 @@ These plugins are in planned/active development. This list is useful if you want
 | Ceph | Collector | Collect from Ceph | - | izabella.raulin@intel.com |
 | SMART SSD | Collector | Collect SMART SSDs | - | lukasz.mroz@intel.com |
 | Perf events| Collector | HW perf events | -| andrzej.kuriata@intel.com |
+| Libvirt | Collector | Collect from libvirt | -| marcin.spoczynski@intel.com |
+| PostgreSQL | Publisher | Publish to PostgreSQL | -| marcin.spoczynski@intel.com |
+
 
 ## Wish List
 This is a wish list of plugins for Pulse. If you see one here and want to start on it please let us know.
