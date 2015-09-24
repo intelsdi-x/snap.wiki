@@ -23,6 +23,7 @@ These plugins are in planned/active development. This list is useful if you want
 | Perf events| Collector | HW perf events | -| andrzej.kuriata@intel.com |
 | Libvirt | Collector | Collect from libvirt | -| marcin.spoczynski@intel.com |
 | PostgreSQL | Publisher | Publish to PostgreSQL | -| marcin.spoczynski@intel.com |
+| Nova | Collector | Collect from Nova/Libvirt | -| marcin.spoczynski@intel.com |
 
 
 ## Wish List
