@@ -31,6 +31,6 @@ func Meta() *plugin.PluginMeta {
 
 ![stage3](https://cloud.githubusercontent.com/assets/1194436/10084316/aa1d2738-62b7-11e5-8cd7-38ebe1497c7e.png)
 
-___Legend:___
+_Legend:_
 
 ![legend](https://cloud.githubusercontent.com/assets/1194436/10084354/e6a2a7f0-62b7-11e5-8b75-dabc7a94b6ff.png)
