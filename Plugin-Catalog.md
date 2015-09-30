@@ -28,7 +28,7 @@ These plugins are in planned/active development. This list is useful if you want
 | Libvirt | Collector | Collect from libvirt | -| marcin.spoczynski@intel.com |
 | PostgreSQL | Publisher | Publish to PostgreSQL | -| marcin.spoczynski@intel.com |
 | Nova | Collector | Collect from Nova/Libvirt | -| marcin.spoczynski@intel.com |
-| Open vSwitch | Collector | Collect Open vSwitch performance date | -| marcin.spoczynski@intel.com |
+| Open vSwitch | Collector | Collect Open vSwitch performance data | -| marcin.spoczynski@intel.com |
 | OSv | Collector | Collect from OSv | -| marcin.spoczynski@intel.com |
 
 
