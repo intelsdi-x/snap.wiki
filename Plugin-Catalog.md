@@ -6,6 +6,8 @@ This is the master catalog of plugins for Pulse. The plugins in this list may be
 
 | Name  | Type  | Description | Link |
 | :------------ |:---------------:| :-----:| :--:|
+| Facter | Collector | Collects from Facter | [pulse-plugin-collector-facter](https://github.com/intelsdi-x/pulse-plugin-collector-facter) |
+| PSUtil | Collector | Collects from psutil | [pulse-plugin-collector-psutil](https://github.com/intelsdi-x/pulse-plugin-collector-psutil) |
 | InfluxDB | Publisher | Writes to Influx Database | [pulse-plugin-publisher-influxdb](https://github.com/intelsdi-x/pulse-plugin-publisher-influxdb) |
 | Kafka | Publisher | Writs to Kafka messaging system | [pulse-plugin-publisher-kafka](https://github.com/intelsdi-x/pulse-plugin-publisher-kafka) |
 | MySQL | Publisher | Writes to MySQL Database | [pulse-plugin-publisher-mysql](https://github.com/intelsdi-x/pulse-plugin-publisher-mysql) |
@@ -22,7 +24,7 @@ These plugins are in planned/active development. This list is useful if you want
 
 | Name  | Type  | Description | Link | Authors |
 | :------------ |:---------------:| :-----:| :--: | :--:|
-| Ceph | Collector | Collect from Ceph | - | izabella.raulin@intel.com |
+| Ceph | Collector | Collect from Ceph | [pulse-plugin-collector-ceph](https://github.com/intelsdi-x/pulse-plugin-collector-ceph) | izabella.raulin@intel.com |
 | SMART SSD | Collector | Collect SMART SSDs | - | lukasz.mroz@intel.com |
 | Perf events| Collector | HW perf events | -| andrzej.kuriata@intel.com |
 | Libvirt | Collector | Collect from libvirt | -| marcin.spoczynski@intel.com |
