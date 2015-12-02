@@ -2,4 +2,4 @@ Welcome to the snap wiki.
 
 There's currently nothing here so here's a snapping turtle. 
 
-![snapping-turtle-plugins](https://cloud.githubusercontent.com/assets/12282848/11524479/0372c0b0-9880-11e5-9980-2996b1655d58.jpg)
+![snapping-turtle-plugins](https://cloud.githubusercontent.com/assets/12282848/11547103/516a352e-9906-11e5-82e5-b9865b2f2ec1.jpg)
